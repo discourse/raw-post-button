@@ -5,3 +5,5 @@
 # https://translate.discourse.org/
 
 sv:
+  button_label: "Markdown-källtext"
+  button_title: "Visa inläggets Markdown-källtext"
